@@ -1,0 +1,141 @@
+
+[     UTC     ] Logs for digitallibrarysystemnkaadwswbgzrtxjab7xeyx.streamlit.app/
+────────────────────────────────────────────────────────────────────────────────────────
+[06:13:48] 🚀 Starting up repository: 'digital-library-system', branch: 'main', main module: 'app.py'
+[06:13:48] 🐙 Cloning repository...
+[06:13:48] 🐙 Cloning into '/mount/src/digital-library-system'...
+
+[06:13:48] 🐙 Cloned repository!
+[06:13:48] 🐙 Pulling code changes from Github...
+[06:13:49] 📦 Processing dependencies...
+
+──────────────────────────────────────── uv ───────────────────────────────────────────
+
+Using uv pip install.
+Using Python 3.14.10 environment at: /home/adminuser/venv
+Resolved 34 packages in 408ms
+Downloading pyarrow (52.5MiB)
+Downloading numpy (15.0MiB)
+Downloading streamlit (10.9MiB)
+Downloading pillow (6.8MiB)
+Downloading pydeck (10.9MiB)
+Downloading pandas (11.5MiB)
+ Downloaded pillow
+ Downloaded pydeck
+ Downloaded streamlit
+ Downloaded numpy
+ Downloaded pandas
+ Downloaded pyarrow
+Prepared 33 packages in 1.29s[2026-12-06 06:13:50.987318] 
+Installed 33 packages in 100ms
+ + altair==6.3.0
+ + anyio==4.16.0
+ + attrs==26.1.0
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + h11==0.16.0
+ + idna==3.21
+ + itsdangerous==2.2.0
+ + jinja2==3.1.6
+ + jsonschema==4.26.0
+ + jsonschema-specifications==2025.9.1
+ + markupsafe==3.0.4
+ + narwhals==2.30.0
+ + numpy==2.5.5
+ + packaging==26.4
+ + pandas==3.1.2
+ + pillow==13.0.0
+ + protobuf==7.36.2
+ + pyarrow==26.0.1
+ + pydeck==[2026-12-06 06:13:51.088708] 0.9.3
+ + python-dateutil==4.0.0
+ + python-multipart==0.0.34
+ + referencing==0.37.0
+ + requests==2.34.2
+ + rpds-py==2026.9.1
+ + starlette==1.10.0
+ + streamlit==1.68.0
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.55.0
+ + watchdog==7.1.1
+ + websockets==17.4
+Collecting certifi>=2026.10.19
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: certifi
+  Attempting uninstall: certifi
+    Found existing installation: certifi 2026.11.20
+    Uninstalling certifi-2026.11.20:
+      Successfully uninstalled certifi-2026.11.20
+Successfully installed certifi-2026.11.20
+Collecting pip>=26.2.2
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 73.1 MB/s  0:00:00[2026-12-06 06:13:54.374071] 
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.2.2
+    Uninstalling pip-26.2.2:
+      Successfully uninstalled pip-26.2.2
+Successfully installed pip-26.3
+Checking if Streamlit is installed
+Found Streamlit version 1.68.0 in the environment
+Detected pyarrow 26.0.1 (known segfault, apache/arrow#50471). Replacing with pyarrow<25.
+Using uv pip install.
+Using Python 3.14.10 environment at: /home/adminuser/venv
+Resolved 1 package in 136ms
+Downloading pyarrow (46.6MiB)
+ Downloaded pyarrow
+Prepared 1 package in 1.05s
+Uninstalled 1 package in 74ms
+Installed 1 package in 28ms
+ - pyarrow==26.0.1
+ + pyarrow==24.0.0
+Installing rich for an improved exception logging
+Using uv pip install.
+Using Python 3.14.10 environment at: /home/adminuser/venv
+Resolved 4 packages in 323ms
+Downloading pygments (1.2MiB)
+ Downloaded pygments
+Prepared 4 packages in 188ms
+Installed 4 packages in 17ms
+ + markdown-it-py==4.3.0
+ [2026-12-06 06:14:02.873053] + mdurl==0.1.2
+ + pygments==2.21.0
+ + rich==15.0.0
+
+────────────────────────────────────────────────────────────────────────────────────────
+
+[06:14:03] 🐍 Python dependencies were installed from /mount/src/digital-library-system/requirements.txt using uv.
+Check if streamlit is installed
+Streamlit is already installed
+Collecting certifi>=2026.10.19
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: certifi
+  Attempting uninstall: certifi
+    Found existing installation: certifi 2026.11.20
+    Uninstalling certifi-2026.11.20:
+      Successfully uninstalled certifi-2026.11.20
+Successfully installed certifi-2026.11.20
+Collecting pip>=26.2.2
+  Downloading pip-26.3-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 38.9 MB/s  0:00:00[2026-12-06 06:14:06.127730] 
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 26.3
+    Uninstalling pip-26.3:
+      Successfully uninstalled pip-26.3
+Successfully installed pip-26.3
+[06:14:09] 📦 Processed dependencies!
+2026-12-06 06:14:12.024 Uvicorn server started on :::8501
+
+
+
+[06:42:22] 🐙 Pulling code changes from Github...
+[06:42:23] 📦 Processing dependencies...
+[06:42:23] 📦 Processed dependencies!
+[06:42:24] 🔄 Updated app!
