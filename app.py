@@ -588,6 +588,14 @@ def page_settings(user):
             set_setting("max_loans", int(mx))
             st.success("Settings saved.")
 
+    st.markdown("#### 💾 Backup and restore")
+    st.download_button("⬇️ Download backup", DB_FILE.read_bytes(),
+                       file_name=f"library_backup_{today()}.db")
+    upload = st.file_uploader("Restore from backup (.db file)", type=["db"])
+    if upload and st.button("Restore now"):
+        DB_FILE.write_bytes(upload.getvalue())
+        st.success("Restored. Please refresh the page.")
+
 
 def page_account(user):
     st.subheader("🙍 My Account")
